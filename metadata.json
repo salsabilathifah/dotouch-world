@@ -1,0 +1,6 @@
+{
+  "name": "DoTouch World",
+  "description": "A Little World Full of Unexpected Adventures — An interactive 2D quest and mini-game universe for Duta, guided by Bila.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
